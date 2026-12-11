@@ -10,3 +10,4 @@ const Name = () => {
 }
 
 export default Name
+// Update main to render this function on index.html
