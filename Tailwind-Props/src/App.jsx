@@ -1,5 +1,16 @@
-import { useState } from 'react'
 // So in this project, I've imported tailwindcss using the guide on their website
+
+//* Steps to import tailwind css
+
+// 1. :npm install tailwindcss
+// 2. :npm install tailwindcss @tailwindcss/vite
+// 3. Update vite.config.js to add
+//    a.import tailwindcss from '@tailwindcss/vite'
+//    b.plugins:[react(),tailwindcss()]
+// 4. In css file, @import "tailwindcss";
+// 5. To use tailwind in html, use className tag
+
+import { useState } from 'react'
 function App() {
   return (
     <>
