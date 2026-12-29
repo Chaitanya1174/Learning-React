@@ -34,7 +34,11 @@ function App() {
     setPassword(pass)
 
   },[length,numAllow,charAllow,setPassword])
-  
+
+// useEffect
+// takes a function that executes whenever changes get detected in the dependencies
+
+// Syntax: useEffect(()=>{function to be executed},[dependencies for execution])
   useEffect(()=>{passwordGenerator()},[length,numAllow,charAllow,passwordGenerator])
 
   return (
