@@ -9,8 +9,10 @@ function App() {
   const [charAllow, setCharAllow] = useState(false);
   const [password, setPassword] = useState("");
 
-  // useRef hook
+  // TODO: understand useRef()
   const passwordRef = useRef(null)
+
+  //TODO: understand useCallback()
 
   const copyPasswordToClipboard = useCallback(()=>{
     passwordRef.current?.select()
@@ -35,7 +37,7 @@ function App() {
 
   },[length,numAllow,charAllow,setPassword])
 
-// useEffect
+//* useEffect
 // takes a function that executes whenever changes get detected in the dependencies
 
 // Syntax: useEffect(()=>{function to be executed},[dependencies for execution])
@@ -53,6 +55,7 @@ function App() {
         className='outline-2 w-full py-1 px-3 mb-5 rounded-lg bg-white text-black'
         placeholder='password'
         readOnly
+        // used useRef() here
         ref={passwordRef}
       />
 
