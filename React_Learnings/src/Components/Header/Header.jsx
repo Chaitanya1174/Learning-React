@@ -8,16 +8,15 @@ export default function Header() {
     isActive
       ? "rounded-md bg-blue-600 px-3 py-1.5 text-sm font-medium text-white"
       : "rounded-md px-3 py-1.5 text-sm font-medium text-gray-300 transition hover:bg-gray-800 hover:text-white";
-
   return (
-    <header className="sticky top-0 z-10 border-b border-gray-800 bg-gray-900/95 backdrop-blur">
-      <div className="mx-auto flex max-w-4xl items-center justify-between px-6 py-4">
+    <header className="sticky top-0 border-b border-gray-800 bg-red-800/50 backdrop-blur">
+      <div className="mx-auto flex max-w-4xl justify-between px-6 py-4">
         
         {/* Brand / Logo — clicking always takes you back to Home */}
-        <Link to="/" className="text-lg font-bold tracking-tight text-white">
+        <Link to="/" className="text-lg font-bold tracking-tight text-black ">
           React Learnings
         </Link>
-        <Link to="/" className="text-lg font-bold tracking-tight text-white">
+        <Link to="/" className="text-lg font-bold tracking-tight text-black">
           Home
         </Link>
 
